@@ -1,0 +1,15 @@
+// module.vshm — VaelShell module manifest.
+//
+// Public symbols live in the `.vsh` files listed under `files` below;
+// mark them with `export fn` / `export let` there. If `functions` or
+// `vars` is given, it is the strict public allowlist.
+
+export module {
+  name: "mod1",
+  version: "0.1.0",
+  files: [
+    "mod.vsh"
+  ]
+}
+
+$END$

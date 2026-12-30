@@ -1,0 +1,23 @@
+id = "vaelshell"
+name = "VaelShell"
+extensions = ["vsh", "vshm"]
+first-line = '^#!.*\bvsh\b'
+line-comment = "//"
+indent = { tab-size = 2, insert-spaces = true }
+scratch-template = '''
+#!/usr/bin/env vsh
+$END$
+'''
+
+[[language-servers]]
+name = "vsh"
+command = "vsh"
+args = ["lsp"]
+root-markers = [".vshrc", ".git"]
+features = [
+    "completion",
+    "hover",
+    "document-symbol",
+    "diagnostics",
+]
+install-hint = "Install VaelShell (https://github.com/vaelworks/vaelshell) and add vsh to PATH"

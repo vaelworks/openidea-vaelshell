@@ -1,0 +1,38 @@
+id = "vaelworks.vaelshell"
+name = "VaelShell"
+version = "0.1.0"
+description = "VaelShell (.vsh, .vshm) language support for OpenIDEA: file detection, shebang recognition, vsh lsp integration (diagnostics, completions, hover, document symbols), snippets, and file templates."
+authors = ["x0craft", "Neotales", "Vaelworks"]
+license = "MIT"
+homepage = "https://github.com/vaelworks/openidea-vaelshell"
+change-notes = "0.1.0: initial VaelShell language definition, vsh lsp wiring, snippets, and file templates."
+categories = ["languages"]
+icon = "icon.svg"
+engines.openidea = "^1.20"
+activation = ["on-language:vaelshell"]
+
+[capabilities]
+required = []
+optional = ["process:vsh"]
+
+[capabilities.reasons]
+"process:vsh" = "Starts the VaelShell language server (`vsh lsp`) for diagnostics, completions, hover, and document symbols. Without it you keep file detection, snippets, and templates."
+
+[[contributes.languages]]
+path = "languages/vaelshell.toml"
+
+[[contributes.snippets]]
+language = "vaelshell"
+path = "snippets/vaelshell.json"
+
+[[contributes.fileTemplates]]
+id = "script"
+name = "VaelShell Script"
+extension = "vsh"
+path = "templates/script.vsh"
+
+[[contributes.fileTemplates]]
+id = "module"
+name = "VaelShell Module"
+extension = "vshm"
+path = "templates/module.vshm"

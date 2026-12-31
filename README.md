@@ -1,6 +1,6 @@
 # VaelShell for OpenIDEA
 
-VaelShell (`.vsh`, `.vshm`) language support for [OpenIDEA](https://github.com/l0ng-ai/openidea):
+VaelShell (`.vsh`, `.vash`, `.vshm`) language support for [OpenIDEA](https://github.com/l0ng-ai/openidea):
 file detection, shebang recognition, `vsh lsp` integration (diagnostics,
 completions, hover, document symbols), snippets, and file templates.
 
@@ -12,7 +12,7 @@ integrations under `editors/` (VS Code, Neovim, Zed, Fresh, JetBrains, …).
 
 ## What you get
 
-- **Language definition** (`languages/vaelshell.toml`): `.vsh` and `.vshm`
+- **Language definition** (`languages/vaelshell.toml`): `.vsh`, `.vash`, and `.vshm`
   files, plus extensionless files whose first line is a VaelShell shebang
   (`^#!.*\bvsh\b`, e.g. `#!/usr/bin/env vsh`). `//` line comments, 2-space
   indents, and a scratch template that starts with the shebang.
@@ -24,7 +24,7 @@ integrations under `editors/` (VS Code, Neovim, Zed, Fresh, JetBrains, …).
   `try`/`catch`, `defer`, `import`, `match`, and a `shebang` starter.
 - **File templates**: **New › VaelShell Script** (`.vsh`, starts with
   `#!/usr/bin/env vsh`) and **New › VaelShell Module** (`.vshm` module
-  manifest; public symbols live in the listed `.vsh` files as `export fn`).
+  manifest; public symbols live in the listed `.vsh`/`.vash` files as `export fn`).
 
 ### Permissions
 

@@ -99,7 +99,7 @@
     "body": [
       "import ${1:std/json}$0"
     ],
-    "description": "Import a std module, installed module, or local .vsh file"
+    "description": "Import a std module, installed module, or local .vsh/.vash file"
   },
   "VaelShell match": {
     "prefix": ["match", "vsh-match"],

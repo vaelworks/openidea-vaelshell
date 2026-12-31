@@ -1,6 +1,6 @@
 id = "vaelshell"
 name = "VaelShell"
-extensions = ["vsh", "vshm"]
+extensions = ["vsh", "vash", "vshm"]
 first-line = '^#!.*\bvsh\b'
 line-comment = "//"
 indent = { tab-size = 2, insert-spaces = true }

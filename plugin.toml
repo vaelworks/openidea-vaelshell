@@ -1,7 +1,7 @@
 id = "vaelworks.vaelshell"
 name = "VaelShell"
 version = "0.1.0"
-description = "VaelShell (.vsh, .vshm) language support for OpenIDEA: file detection, shebang recognition, vsh lsp integration (diagnostics, completions, hover, document symbols), snippets, and file templates."
+description = "VaelShell (.vsh, .vash, .vshm) language support for OpenIDEA: file detection, shebang recognition, vsh lsp integration (diagnostics, completions, hover, document symbols), snippets, and file templates."
 authors = ["x0craft", "Neotales", "Vaelworks"]
 license = "MIT"
 homepage = "https://github.com/vaelworks/openidea-vaelshell"
